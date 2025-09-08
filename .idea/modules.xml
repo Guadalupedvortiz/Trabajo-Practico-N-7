@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/InformeTP7.md/InformeTP7.md.iml" filepath="$PROJECT_DIR$/InformeTP7.md/InformeTP7.md.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TP-N7.iml" filepath="$PROJECT_DIR$/TP-N7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/src/src.iml" filepath="$PROJECT_DIR$/src/src.iml" />
+      <module fileurl="file://$PROJECT_DIR$/untitled/untitled.iml" filepath="$PROJECT_DIR$/untitled/untitled.iml" />
+    </modules>
+  </component>
+</project>
